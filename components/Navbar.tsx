@@ -10,6 +10,7 @@ import useBodyScrollLock from "@/hooks/useBodyScrollLock";
 const navItems = [
   { label: "Services", id: "services" },
   { label: "Gallery", id: "designs" },
+  { label: "Get Estimate", id: "estimate" },
   { label: "Pricing", id: "pricing" },
   { label: "Contact", id: "contact" },
 ];
@@ -131,6 +132,13 @@ export default function Navbar() {
               </Link>
             ))}
           </div>
+
+          <a
+            href={`tel:+${PHONE_NUMBER}`}
+            className="btn-primary hidden px-5 py-2 text-sm md:inline-flex"
+          >
+            📞 Call Now
+          </a>
 
           <button
             type="button"

@@ -11,7 +11,7 @@ import Footer from "../components/Footer";
 import FadeInSection from "../components/FadeInSection";
 import CitySEO from "../components/CitySEO";
 import TrustProof from "../components/TrustProof";
-import Testimonials from "../components/Testimonials";
+import CostEstimator from "../components/CostEstimator";
 import HomeHeroSection from "../components/HomeHeroSection";
 import ContactSection from "../components/ContactSection";
 
@@ -61,11 +61,11 @@ export default function Home() {
       </FadeInSection>
 
       <FadeInSection>
-        <Pricing />
+        <CostEstimator />
       </FadeInSection>
 
       <FadeInSection>
-        <Testimonials />
+        <Pricing />
       </FadeInSection>
 
       <FadeInSection>

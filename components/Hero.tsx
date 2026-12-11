@@ -38,7 +38,7 @@ export default function Hero({ openForm }: { openForm: () => void }) {
   ];
 
   const stats = [
-    { value: "750+", label: "Bespoke Interiors Delivered" },
+    { value: "Free", label: "Design Consultation" },
     { value: "15 Years", label: "Warranty on Kitchens & Wardrobes" },
     { value: "South India", label: "AP · Telangana · Karnataka" },
   ];
@@ -70,7 +70,7 @@ export default function Hero({ openForm }: { openForm: () => void }) {
         </h1>
 
         <p className="mx-auto mb-3 max-w-2xl text-sm tracking-wide text-gray-200 md:text-base">
-          Luxury Interior Designers in Hyderabad & Bangalore
+          Luxury Interior Designers across Andhra Pradesh, Telangana & Karnataka
         </p>
 
         <p className="mx-auto mb-6 max-w-xl text-gray-300 md:mb-8">
@@ -83,8 +83,8 @@ export default function Hero({ openForm }: { openForm: () => void }) {
             Schedule Free Design Consultation
           </button>
 
-          <a href="#designs" className="btn-outline px-8 py-4">
-            View Design Gallery
+          <a href="#estimate" className="btn-outline px-8 py-4">
+            💰 Get Instant Price Estimate
           </a>
         </div>
 

@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: "Which cities do you serve?",
-    a: "We currently work in Anantapur, Hyderabad, Bangalore, and Tirupati.",
+    a: "We work in Tirupati, Anantapur, Hyderabad, Bangalore, Vijayawada, Guntur, and Kurnool.",
   },
 ];
 
