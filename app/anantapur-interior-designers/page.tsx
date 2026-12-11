@@ -14,7 +14,7 @@ export const metadata = {
     title: "Pearl Interiors – Interior Designers in Anantapur",
     description:
       "Premium interior design, execution and turnkey project delivery for Anantapur homes, villas and offices.",
-    url: "https://pearl-interiors.vercel.app/anantapur-interior-designers",
+    url: `${SITE_URL}/anantapur-interior-designers`,
     images: [
       {
         url: "/og-image.jpg",

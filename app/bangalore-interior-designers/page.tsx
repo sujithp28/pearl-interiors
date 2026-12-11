@@ -14,7 +14,7 @@ export const metadata = {
     title: "Pearl Interiors – Interior Designers in Bangalore",
     description:
       "Luxury interior design solutions in Bangalore for homes, apartments and offices.",
-    url: "https://pearl-interiors.vercel.app/bangalore-interior-designers",
+    url: `${SITE_URL}/bangalore-interior-designers`,
     images: [
       {
         url: "/og-image.jpg",

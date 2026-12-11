@@ -14,7 +14,7 @@ export const metadata = {
     title: "Pearl Interiors – Interior Designers in Vijayawada",
     description:
       "Luxury interior design solutions in Vijayawada for homes, apartments and offices.",
-    url: "https://pearl-interiors.vercel.app/vijayawada-interior-designers",
+    url: `${SITE_URL}/vijayawada-interior-designers`,
     images: [
       {
         url: "/og-image.jpg",

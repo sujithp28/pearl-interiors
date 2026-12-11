@@ -14,7 +14,7 @@ export const metadata = {
     title: "Pearl Interiors – Interior Designers in Guntur",
     description:
       "Luxury interior design solutions in Guntur for homes, apartments and offices.",
-    url: "https://pearl-interiors.vercel.app/guntur-interior-designers",
+    url: `${SITE_URL}/guntur-interior-designers`,
     images: [
       {
         url: "/og-image.jpg",

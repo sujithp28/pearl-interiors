@@ -14,7 +14,7 @@ export const metadata = {
     title: "Pearl Interiors – Interior Designers in Kurnool",
     description:
       "Luxury interior design solutions in Kurnool for homes, apartments and offices.",
-    url: "https://pearl-interiors.vercel.app/kurnool-interior-designers",
+    url: `${SITE_URL}/kurnool-interior-designers`,
     images: [
       {
         url: "/og-image.jpg",

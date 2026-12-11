@@ -14,7 +14,7 @@ export const metadata = {
     title: "Pearl Interiors – Interior Designers in Tirupati",
     description:
       "Luxury turnkey interior design services in Tirupati for homes and commercial interiors.",
-    url: "https://pearl-interiors.vercel.app/tirupati-interior-designers",
+    url: `${SITE_URL}/tirupati-interior-designers`,
     images: [
       {
         url: "/og-image.jpg",

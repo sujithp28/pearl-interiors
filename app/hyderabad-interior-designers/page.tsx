@@ -14,7 +14,7 @@ export const metadata = {
     title: "Pearl Interiors – Interior Designers in Hyderabad",
     description:
       "Premium interior design solutions in Hyderabad with turnkey execution and confidentiality.",
-    url: "https://pearl-interiors.vercel.app/hyderabad-interior-designers",
+    url: `${SITE_URL}/hyderabad-interior-designers`,
     images: [
       {
         url: "/og-image.jpg",
